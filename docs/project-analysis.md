@@ -35,12 +35,15 @@ Single branch: `main`.
 
 ## Known issues
 
-- Submit input has `type` twice (`type="submit" type="butto"`); the browser uses the first, so it works, but the markup is invalid.
 - The search form uses `grid-cols-5` with no mobile breakpoint, so it is cramped on phones.
 - `placeholder:gray-100` is not a valid Tailwind class and has no effect.
 - `src/app_input.css` uses `width: fill-available`, which needs vendor prefixes (`-webkit-fill-available`) in most browsers.
 - `package.json` repository and homepage URLs use the old name `Pick-and-Share-Template`; GitHub redirects them.
 - File name typo `search_sectino_bg.svg` (used consistently, so it works).
+
+## Fixed
+
+- 2026-12-20: search button had `type` twice (`type="submit" type="butto"`); the extra attribute was removed.
 
 ## Secrets check
 
